@@ -1,0 +1,6 @@
+# Normalize line endings so Windows and Steam Deck (Linux) checkouts match.
+* text=auto eol=lf
+*.png binary
+*.wav binary
+*.ogg binary
+*.ttf binary
